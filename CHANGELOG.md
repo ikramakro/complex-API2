@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- 2022-09-08: Update README
 - 2022-07-01: fix(db): update env example
 - 2021-07-26: test(routes): improve error messages
 - 2025-09-03: Patch security issue
