@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- 2024-09-26: Clean up unused imports
 - 2023-08-15: perf(core): resolve timeout on slow networks
 - 2022-09-08: Update README
 - 2022-07-01: fix(db): update env example
